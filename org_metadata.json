@@ -302,6 +302,15 @@
     },
 
     {
+        "name": "CAFES Ottawa: Ottawa Green Drinks",
+        "description": "Informal meet-ups for people who work in the environmental field.",
+        "url": "https://cafesottawa.ca/green-drinks/",
+        "scope": "local",
+        "category": "environment",
+        "address": "215 Preston Street"
+    },
+
+    {
         "name": "Caldwell Family Centre",
         "description": "Reduces the impact of poverty in Ottawa.",
         "url": "https://caldwellfamilycentre.ca/",
@@ -317,7 +326,8 @@
         "description": "Changes industry standards, develops best practices, and provides the tools and training needed for sustainable green building everywhere.",
         "url": "https://www.cagbc.org/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": "100 Murray Street"
     },
 
     {
@@ -332,7 +342,8 @@
         "description": "Connects, supports, and mobilizes an informed and committed network to secure a healthy environment and stable climate for Canada.",
         "url": "https://www.rcen.ca/en/home",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -356,15 +367,8 @@
         "description": "Propels environmental learning among practitioners nationwide by offering professional development opportunities and establishing a centralized platform for networking and collaborative endeavours. Convenes the multifaceted environmental and sustainability education (ESE) community primarily through conferences, leadership training programs, webinars, and the esteemed national Awards of Excellence.",
         "url": "https://www.eecom.org/",
         "scope": "national",
-        "category": "environment"
-    },
-
-    {
-        "name": "Canadian Network for Human Health and the Environment (CNHHE)",
-        "description": "Engages members in the Chemicals Management Plan (CMP) run jointly by Health Canada (HC) and Environment and Climate Change Canada (ECCC).",
-        "url": "https://cnhhe.nb.lung.ca/",
-        "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -372,7 +376,8 @@
         "description": "Advocates on behalf of the wind energy, solar energy, and energy storage industries to benefit Canada's economy and energy future. Increases stakeholder understanding that renewable electricity and energy storage are clean, low-cost, reliable, flexible, and scalable solutions for Canada's energy needs. Provides a forum devoted to dialogue, collaboration, stewardship, and growth of the industry.",
         "url": "https://renewablesassociation.ca/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": "211-110 Didsbury Road"
     },
 
     {
@@ -380,7 +385,8 @@
         "description": "Provides a full suite of solar solutions, both as a module and solar services provider.",
         "url": "https://www.csisolar.com/na/canada/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -699,7 +705,8 @@
         "description": "Enables communities to improve air quality, advance active transportation, and take bold climate action. Convenes networks, leads research and knowledge transfer, and catalyzes transformative action.",
         "url": "https://climateactionpartnership.ca/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -737,7 +744,8 @@
         "description": "Promotes and continually strengthens a watershed-based conservation coalition in Ontario.",
         "url": "https://conservationontario.ca/",
         "scope": "provincial",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -745,7 +753,8 @@
         "description": "Works alongside governments, communities, and change-makers - both in Canada and abroad - to advance practical solutions that create a fairer, safer, and more sustainable world.",
         "url": "https://cooperation.ca/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": "123 Slater Street"
     },
 
     {
@@ -896,16 +905,17 @@
         "description": "Works to make Ottawa the green capital of Canada.",
         "url": "https://www.ecologyottawa.ca/",
         "scope": "local",
-        "category": "environment"
+        "category": "environment",
+        "address": "123 Slater Street"
     },
 
     {
         "name": "Ecovillage Network of Canada",
-        "name": "Ecovillage Network of Canada",
         "description": "Facilitates the exchanges of ideas and information on sustainable ways of living in communities and promotes the principles and practices developed in the ecovillages around the world.",
-        "url": "https://ecovillagenetworkcanada.wordpress.com/?fbclid=IwY2xjawONOGJleHRuA2FlbQIxMABicmlkETFnbU52T3dQcHVLbDl2UEREc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHs6DrDHMVweN9zuhmuADD70uS7Iq1Qsr_zu-aV7Eq50O0YqsXExwjZ8G-VdG_aem_j_xM3qociIdAAtbH9bMJWQ",
+        "url": "https://ecovillagenetworkcanada.wordpress.com/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -940,7 +950,8 @@
         "description": "Scopes, designs, delivers, and scales practical solutions to dramatically reduce climate emissions in our communities.",
         "url": "https://envirocentre.ca/",
         "scope": "local",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -948,7 +959,8 @@
         "description": "Supports, promotes, and advocates for fairer terms of trade for farmers and workers disadvantaged by unfair global trade structures.",
         "url": "https://fairtrade.net/ca-en.html",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": "100-310 Miwate Private"
     },
 
     {
@@ -1037,7 +1049,8 @@
         "description": "Promotes the development of marketing synergies, directly linked to local, regional, provincial, and national strategies. Provides unique and effective opportunities to develop the experience of the gardening sector, its markets, and the buy-in of all those involved.",
         "url": "https://gardensottawa.ca/",
         "scope": "local",
-        "category": "environment"
+        "category": "environment",
+        "address": "450 Churchill Avenue North"
     },
 
     {
@@ -1151,7 +1164,8 @@
         "description": "Connect motivated, passionate people with opportunities in environment and sustainability: meaningful work with environmental organizations, sustainable business, and municipal and federal government.",
         "url": "https://www.goodwork.ca/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -1419,7 +1433,8 @@
         "description": "Connects community-based climate action groups through a national network to share resources, co-create innovative programming, and elevate our collective impact.",
         "url": "https://greencommunitiescanada.org/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -1427,7 +1442,8 @@
         "description": "Directory for green, sustainable, eco-friendly, renewable, natural, and organic resources",
         "url": "https://greenottawa.ca/",
         "scope": "local",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -1435,7 +1451,8 @@
         "description": "Harnesses the power of diverse faith and spiritual groups through education, capacity-building, and collective action to build more resilient and sustainable communities.",
         "url": "https://www.greeningsacredspaces.ca/",
         "scope": "local",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -1637,14 +1654,6 @@
     },
 
     {
-        "name": "LandOwner Resource Centre",
-        "description": "Provides integrated information and referrals for landowners through a one-window approach.",
-        "url": "http://www.lrconline.com/",
-        "scope": "local",
-        "category": "environment"
-    },
-
-    {
         "name": "Landseed",
         "description": "Addresses the Canadian housing crisis by leveraging community market data and AI systems to solution the problems and support attainable housing opportunities for corhorts in need.",
         "url": "https://landseed.ca/",
@@ -1708,7 +1717,17 @@
         "description": "Offers free, authoritative, and unbiased gardening advice to the public.",
         "url": "https://mgottawa.ca/",
         "scope": "local",
-        "category": "environment"
+        "category": "environment",
+        "address": [
+            "Barrhaven Market, Strandherd Drive",
+            "579 Byron Avenue",
+            "Parkdale Avenue / Wellington Street",
+            "2345 Alta Vista Drive",
+            "1525 Princess Patricia Way",
+            "185 Main Street",
+            "211-A Waverley Street",
+            "203 Stanley Avenue"
+        ]
     },
 
     {
@@ -1826,7 +1845,8 @@
         "description": "Provides unique value in the Capital Region by fulfilling three specific roles: long-term planner of federal lands, principal steward of nationally significant public places, and creative partner committed to excellence in development and conservation.",
         "url": "https://ncc-ccn.gc.ca/",
         "scope": "local",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -1919,7 +1939,8 @@
         "description": "Works to move Ontario to a zero-carbon electricity grid by 2035 or sooner and lower electricity bills through an integrated combination of energy efficiency and demand management; cost-effective, made-in-Canada renewable energy; and energy storage.",
         "url": "http://www.cleanairalliance.org",
         "scope": "provincial",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -1954,7 +1975,8 @@
         "description": "Accelerates Ontario's transition to low-carbon technologies by supporting sustainable energy jobs and businesses.",
         "url": "https://ontario-sea.org/",
         "scope": "provincial",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -2111,14 +2133,6 @@
         "url": "https://cgogmc.com/",
         "scope": "local",
         "category": "2SLGBTQIA+"
-    },
-
-    {
-        "name": "Ottawa Green Drinks",
-        "description": "Informal meet-ups for people who work in the environmental field.",
-        "url": "https://www.greendrinks.org/ON/Ottawa",
-        "scope": "local",
-        "category": "environment"
     },
 
     {
@@ -2519,7 +2533,8 @@
         "description": "Works with government stakeholders and policymakers to identify climate solutions with growth opportunities. Shares expertise in planning and building initiatives with economic and environmental sustainability. Advocates for increases in adoption, production, and innovation of biofuels, renewable products, and clean technologies.",
         "url": "https://ricanada.org/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": "54 Murray Street"
     },
 
     {
@@ -2549,6 +2564,15 @@
         "url": "https://www.rideauspeedeaus.com/",
         "scope": "local",
         "category": "2SLGBTQIA+"
+    },
+
+    {
+        "name": "Rideau Valley Conservation Authority",
+        "description": "Understands, manages, protects, restores, and enhances the Rideau watershed through science, stewardship, education, policy, and leadership.",
+        "url": "https://www.rvca.ca/",
+        "scope": "local",
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -2694,7 +2718,8 @@
         "description": "Empowers people to be leaders in protecting, restoring, and enjoying healthy and safe ecosystems.",
         "url": "https://www.sierraclub.ca/",
         "scope": "national",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -2757,14 +2782,6 @@
     },
 
     {
-        "name": "Stewardship Directory",
-        "description": "Helps community stewardship groups, organizations, businesses, and government connect with each other to share their experiences and lessons learned in stewardship and natural resource management.",
-        "url": "https://stewardshipdirectory.com/",
-        "scope": "national",
-        "category": "environment"
-    },
-
-    {
         "name": "Suicide Crisis Helpline",
         "description": "Provides moments of connection that create hope, support recovery, and save lives. Helps people connect to their strengths and find new ways to cope, live, and thrive.",
         "url": "https://988.ca/",
@@ -2788,15 +2805,8 @@
         "description": "Strengthens environmental non-profit leadership.",
         "url": "https://www.sustainabilitynetwork.ca/",
         "scope": "national",
-        "category": "environment"
-    },
-
-    {
-        "name": "Sustainable Eastern Ontario",
-        "description": "Fosters partnerships and collaborations on sustainability activities throughout Eastern Ontario. Connects sustainability groups together, develops strategic collaborations across the sector, builds capacity of administration and operations, and celebrates successes across the region. Raises the profile and capability of sustainability initiatives and tells the story of transition and resilience in our community.",
-        "url": "https://www.sustainableeasternontario.ca/",
-        "scope": "provincial",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
@@ -2804,7 +2814,8 @@
         "description": "Helps clients assess their environmental footprint, identify risks and opportunities, and work with their organizations to set a pathway to become leaders in their sector.",
         "url": "https://www.sustainableinsights.ca/ottawa/",
         "scope": "local",
-        "category": "environment"
+        "category": "environment",
+        "address": ""
     },
 
     {
