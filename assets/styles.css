@@ -815,6 +815,10 @@ h1 em {
   box-shadow: 0 8px 24px #173f4c26
 }
 
+#map {
+  height: 180px
+}
+
 @media (width<=800px) {
   .hero {
     grid-template-columns: 1fr 235px;

@@ -18,6 +18,12 @@
   <link rel="icon" href="/assets/ottawa_orgs_logo.png">
   <link rel="stylesheet" href="/assets/styles.css"> 
   <link rel="preload" href="/assets/Sentient/Fonts/WEB/fonts/Sentient-Extralight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""></script>
   <script type="module" src="filter.js">    
   </script>
   <script type="application/ld+json">
@@ -99,6 +105,7 @@
           </div>
         </fieldset>
       </div>
+      <div id="map"></div>
       <div class="org-list" id="org-list">
         <!-- <article class="org-card" data-resource-id="Amethyst Centre Ottawa" data-browse-views="2SLGBTQIA+" lang="en">
           <div class="card-header">
@@ -142,6 +149,7 @@
         Marker icons created by FR Media: <a href="https://www.flaticon.com/free-icons/marker">Flaticon</a>
       </p>
     </div>
+    <script type="module" src="map.js"></script>
   </footer>
 </body>
 
