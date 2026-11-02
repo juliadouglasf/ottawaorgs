@@ -307,7 +307,8 @@
         "url": "https://cafesottawa.ca/green-drinks/",
         "scope": "local",
         "category": "environment",
-        "address": "215 Preston Street"
+        "address": "215 Preston Street",
+        "lat_long": "[45.4058601, -75.7122032]"
     },
 
     {
@@ -327,7 +328,8 @@
         "url": "https://www.cagbc.org/",
         "scope": "national",
         "category": "environment",
-        "address": "100 Murray Street"
+        "address": "100 Murray Street",
+        "lat_long": "[45.429633, -75.6931066]"
     },
 
     {
@@ -377,7 +379,8 @@
         "url": "https://renewablesassociation.ca/",
         "scope": "national",
         "category": "environment",
-        "address": "211-110 Didsbury Road"
+        "address": "211-110 Didsbury Road",
+        "lat_long": "[45.306589, -75.916448]"
     },
 
     {
@@ -754,7 +757,8 @@
         "url": "https://cooperation.ca/",
         "scope": "national",
         "category": "environment",
-        "address": "123 Slater Street"
+        "address": "123 Slater Street",
+        "lat_long": "[45.4208972, -75.6967435]"
     },
 
     {
@@ -906,7 +910,8 @@
         "url": "https://www.ecologyottawa.ca/",
         "scope": "local",
         "category": "environment",
-        "address": "123 Slater Street"
+        "address": "123 Slater Street",
+        "lat_long": "[45.4208972, -75.6967435]"
     },
 
     {
@@ -960,7 +965,8 @@
         "url": "https://fairtrade.net/ca-en.html",
         "scope": "national",
         "category": "environment",
-        "address": "100-310 Miwate Private"
+        "address": "100-310 Miwate Private",
+        "lat_long": "[45.4208777, -75.6901106]"
     },
 
     {
@@ -1050,7 +1056,8 @@
         "url": "https://gardensottawa.ca/",
         "scope": "local",
         "category": "environment",
-        "address": "450 Churchill Avenue North"
+        "address": "450 Churchill Avenue North",
+        "lat_long": "[45.3901004, -75.7528402]"
     },
 
     {
@@ -1726,7 +1733,17 @@
             "1525 Princess Patricia Way",
             "185 Main Street",
             "211-A Waverley Street",
-            "203 Stanley Avenue"
+            "203 Stanley Avenue"            
+        ],
+        "lat_long": [
+            "[45.292779, -75.7287686]",
+            "[45.392056, -75.750196]",
+            "[45.4208777, -75.6901106]",
+            "[45.3841485, -75.661627]",
+            "[45.4010048, -75.6825204]",
+            "[45.4095851, -75.6779569]",
+            "[45.415666, -75.6888045]",
+            "[45.4388198, -75.6852248]"
         ]
     },
 
@@ -2534,7 +2551,8 @@
         "url": "https://ricanada.org/",
         "scope": "national",
         "category": "environment",
-        "address": "54 Murray Street"
+        "address": "54 Murray Street",
+        "lat_long": "[45.4294045, -75.6942616]"
     },
 
     {
