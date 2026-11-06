@@ -886,6 +886,17 @@
     },
 
     {
+        "name": "Coalition of Community Health and Resource Centres of Ottawa (CHRCs)",
+        "description": "Works together as a Coalition to address mental health, poverty reduction, housing issues, and other aspects of equity.",
+        "url": "https://coalitionottawa.ca/",
+        "scope": "local",
+        "category": "health",
+        "address": "",
+        "lat": "",
+        "long": ""
+    },
+
+    {
         "name": "Community Compassion Centre Food Bank",
         "description": "Provides food and assistance to our K1C neighbours.",
         "url": "https://cpcorleans.ca/foodbank/",
@@ -1819,6 +1830,14 @@
     },
 
     {
+        "name": "Health Charities Coalition of Canada (HCCC)",
+        "description": "Member health charities work together to identify the needs of patients and create opportunities for improved health outcomes for all Canadians.",
+        "url": "https://www.healthcharities.ca/",
+        "scope": "national",
+        "category": "health"
+    },
+
+    {
         "name": "Heart to Home Meals",
         "description": "Delivers meals straight to the door of seniors.",
         "url": "https://www.hearttohomemeals.ca/",
@@ -2432,6 +2451,17 @@
         "name": "Ontario Health atHome",
         "description": "Helps everyone to be healthier at home through integrated and equitable care in partnership with the communities it serves.",
         "url": "https://ontariohealthathome.ca/",
+        "scope": "provincial",
+        "category": "health",
+        "address": "",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Ontario Health Coalition",
+        "description": "Works to honour and strengthen the principles of the Canada Health Act, led by core values of equality, democracy, social inclusion, and social justice and by the five principles of the Act: universality, comprehensiveness, portability, accessibility, and public administration.",
+        "url": "https://www.ontariohealthcoalition.ca/",
         "scope": "provincial",
         "category": "health",
         "address": "",
