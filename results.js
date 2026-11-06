@@ -29,11 +29,11 @@ fetch('org_metadata.json')
         console.log("Fuse is available");
 
         const options = {
-          // keys: ["accessibility_orgs.name", "accessibility_orgs.description", "homelessness_orgs.name"],
-          // keys: [['accessibility_orgs', 'name']],
+          // keys: ["health_orgs.name", "health_orgs.description", "homelessness_orgs.name"],
+          // keys: [['health_orgs', 'name']],
           // keys: [
           //   {
-          //     name: 'name', getFn: (accessibility_orgs) => accessibility_orgs.name 
+          //     name: 'name', getFn: (health_orgs) => health_orgs.name 
           //   }
           // ],
           keys: ['name', 'description', 'url', 'scope'],

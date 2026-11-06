@@ -1,7 +1,7 @@
 [
     {
         "name": "1Call1Click.ca",
-        "category": "accessibility",
+        "category": "health",
         "description": "Helps children, youth, and families/caregivers connect with the right mental health, addictions, substance use health, and neurodevelopmental health services and care when they need it.",
         "url": "https://www.kidscomefirst.ca/en/index.aspx",
         "scope": "local"        
@@ -33,7 +33,7 @@
         "name": "Abilities Ottawa",
         "description": "Programs and initiatives that support quality participation, community capacity building, and educational opportunities that break down barriers and increase inclusive recreational and sport opportunities for people of all abilities.",
         "url": "https://abilitiescentreottawa.org",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -43,7 +43,7 @@
         "name": "Ability First Ottawa",
         "description": "Comprehensive services and support for people with disabilities.",
         "url": "https://abilityfirstottawa.org",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -53,7 +53,7 @@
         "name": "ABLE2",
         "description": "Empowers individuals of all ages across the disability spectrum to lead fulfilling lives by supporting them with programs, services, and resources.",
         "url": "https://www.able2.org",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -64,7 +64,7 @@
         "description": "Makes it easier to help find mental health, substance use, and addictions support, services, and care.",
         "url": "https://www.accessmha.ca/",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -86,7 +86,7 @@
         "description": "Provides evidence-based, innovative, and leading-edge assessment and intervention for children and youth. Offers speech language pathology, occupational therapy, applied behaviour analysis, and mental health services.",
         "url": "https://actlearningcentre.ca/",
         "scope": "local, provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -106,7 +106,7 @@
         "name": "Active Abilities Canada",
         "description": "Brings physical activity, recreation, and sport professionals together to ensure participation for people of all abilities.",
         "url": "https://activeabilities.ca/",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -138,7 +138,7 @@
         "description": "Connects community members to the information and resources that they need. Delivers credible, reliable, and evidence-informed resources in an unbiased and accessible way.",
         "url": "https://aidecanada.ca/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -169,7 +169,7 @@
         "description": "Offers support to adults who feel they may not fit into more mainstream programs. Offers a flexible, person-centred approach to learning and skill development.",
         "url": "https://www.also-ottawa.org/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -180,7 +180,7 @@
         "description": "Delivers programs and services to individuals impacted by dementia.",
         "url": "https://alzheimer.ca/ottawa/en",
         "scope": "local, national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -193,7 +193,7 @@
         "scope": "local",
         "category": [
             "2SLGBTQIA+",
-            "accessibility"
+            "health"
         ]
     },
 
@@ -203,7 +203,7 @@
         "url": "https://ancoura.ca/",
         "category": [
             "housing",
-            "accessibility"
+            "health"
         ]
     },
 
@@ -234,7 +234,7 @@
         "description": "Works together to champion a National Autism Strategy that ensures Autistic people have equal rights and opportunities for full participation and acceptance in Canadian society.",
         "url": "https://autismalliance.ca/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -245,7 +245,7 @@
         "description": "Advocates for, supports, and educates people on the Autism Spectrum, their families, and community members living in Canada, through the authentic lens of lived experience.",
         "url": "https://www.autismcanada.org/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -256,7 +256,7 @@
         "description": "Provides information on autism, supports autism research, and implements programs and services for the autism community to address the issues that affect Ontarians with autism, their families, and their caregivers.",
         "url": "https://www.autismontario.com/",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -288,7 +288,7 @@
         "url": "https://www.behaviouralsupportsontario.ca/",
         "scope": "provincial",
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -358,7 +358,7 @@
         "name": "Breaking925",
         "description": "Dismantles systemic employment barriers faced by mid-senior career level professionals due to disabilities.",
         "url": "https://www.breaking925.ca/",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -381,7 +381,7 @@
         "url": "https://www.bruyere.org/en/memory-program",
         "scope": "local",
         "category": [
-            "accessibility"
+            "health"
         ]
     },
 
@@ -422,7 +422,7 @@
         "name": "Canadian Council of the Blind",
         "description": "Vibrant network of active members across Canada. Each chapter is unique to its geographic area and engages in a variety of social and recreational activities based on the particular interests of their local members.",
         "url": "https://ccbnational.net/shaggy",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -444,7 +444,7 @@
         "description": "Creating accessible, connected, and equitable communities for Canadians with hearing loss.",
         "url": "https://chha.ca",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -455,7 +455,7 @@
         "description": "Aims to ensure that all people in Canada experience good mental health and well-being.",
         "url": "https://cmha.ca/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -499,7 +499,7 @@
         "description": "Ontario's population-based, province-wide, organized screening program designed to increase screening participation and reduce deaths from colorectal cancer.",
         "url": "https://www.cancercareontario.ca/en/cancer-care-ontario/programs/screening-programs/colon-cancer-check-colorectal-screening?afd_azwaf_tok=eyJraWQiOiJBQTFBOUFGMTM1QUU0NDI0RDgyN0I1M0MwOUYyRDA4N0JCRTQxMjRENDE4MDNFMzY5NkYwMUYwQjk2NUU4RTUzIiwiYWxnIjoiUlMyNTYifQ.eyJhdWQiOiJ3d3cuY2FuY2VyY2FyZW9udGFyaW8uY2EiLCJleHAiOjE3ODk0ODgxNjksImlhdCI6MTc4OTQ4ODE1OSwiaXNzIjoidGllcjEtNTZkOTU0YzY2Yi03OHE1eiIsInN1YiI6IjY5LjE5Ni4xNjMuNDIiLCJkYXRhIjp7InR5cGUiOiJpc3N1ZWQiLCJyZWYiOiIyMDI2MDkxNVQxNjAyMzlaLTE1NmQ5NTRjNjZiNzhxNXpoQzFURUJuY2tzMDAwMDAwMDVmZzAwMDAwMDAwNGV5MCIsImIiOiJzcDYzTThEZ1F4R0FLaE1OM3Y1ZHJnaWxHQTdfbm1NNElTZGM2WU92N2hnIiwiaCI6Im9WUVoyZzRMSnpuMHZfNGRpbGFVTWZOZDBTWWplaDFhZ1YwSi1rV2Ziak0ifX0.DLyxt2JNQfXdg0wDrQW1jqEvdAwByRWqVxeloQKr3mND2HvTK1afSVWs6ZTq-AYPdk8bYTUxEZVOROcKp5GsLqeAUTpuHVfNikjFp64Le_ggvjEApVajaTTG3KMHqzK91StXW6h-8Ty3tf0m-LdM7zngzxh2VcSYvE7dnubYxHSkLxXm-3iiYfboAOmiqBeoukbZ7QtFUu3uuyi7vMEVBPHb6oUCrkU5VhSm3vP_AvxVVViNhB1QY4_j3NMV2zEpmNWQjjoKYyYV2uknUfkm-DiTEyXquGWZBgKUxK-iqDEPSuxKgR47u65y0ylFAq_A0Suh0HDSUZ-YiBc99PQeaA.WF3obl2IDtqgvMFRqVdYkD5s",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -543,7 +543,7 @@
         "url": "https://carefor.ca/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -594,7 +594,7 @@
         "description": "Helps people facing barriers find meaningful employment as a pathway to dignity, purpose, and community.",
         "url": "https://causewayworkcentre.org/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -605,7 +605,7 @@
         "description": "Delivers impactful care in homes and communities across the country. Supports Canadians and caregivers with flexible, accessible healthcare services and innovative clinical programs that maximise independence, function, and well-being.",
         "url": "https://www.cbihomehealth.ca/",
         "scope": "local, national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -701,7 +701,7 @@
         "url": "https://www.centretownchc.org/programs/the-lesa-program%3A-substance-use-%26-problem-gambling-supports-for-people-55%2B",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -752,7 +752,7 @@
         "description": "Provides many resources and support services to help children, youth, and families navigate an autism spectrum disorder (ASD) diagnosis.",
         "url": "https://www.cheo.on.ca/en/clinics-services-programs/autism-services.aspx",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -774,7 +774,7 @@
         "description": "Provides early, intensive, and skillfully implemented intervention for children diagnosed within the autism spectrum disorders.",
         "url": "https://www.childrenatrisk.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -842,7 +842,7 @@
             "provincial"
         ],
         "category": [
-            "accessibility",
+            "health",
             "low-income",
             "seniors"
         ]
@@ -854,7 +854,7 @@
         "url": "https://ottawa.ca/en/family-and-social-services/housing-and-homelessness/subsidized-housing/portable-housing-benefit",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "housing",
             "indigenous",
             "low-income",
@@ -921,7 +921,7 @@
         "description": "Helps people find mental health, addiction, and problem gambling support services across Ontario, Canada. Provides real-time support and trusted information 24 hours a day, 7 days a week.",
         "url": "https://connexontario.ca/",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -997,7 +997,7 @@
         "description": "Responds quickly to phone calls and within 24 hours to see someone face-to-face.",
         "url": "https://crisisline.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1008,7 +1008,7 @@
         "description": "Develops and delivers a wide range of individualised mental health services to children and their families.",
         "url": "https://crossroadschildren.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1041,7 +1041,7 @@
         "url": "http://www.davesmithcentre.org/",
         "scope": "local",
         "category": [
-            "accessibility"
+            "health"
         ]
     },
 
@@ -1051,7 +1051,7 @@
         "url": "https://dementiahelp.ca/",
         "scope": "local", 
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -1061,7 +1061,7 @@
         "description": "Advocates for the rights of citizens labelled with an intellectual/developmental disability to have access to the same opportunities and choices as other Ontarians.",
         "url": "https://daneo-raipheo.ca",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1072,7 +1072,7 @@
         "description": "Contributes to a healthier and safer community by providing suicide prevention, crisis intervention, psychological stabilisation, emotional support, information, referral, and education services, without judgement, to individuals in need.",
         "url": "https://www.dcottawa.on.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1087,7 +1087,7 @@
             "provincial"
             ],
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -1097,7 +1097,7 @@
         "description": "Provides teen groups for teens diagnosed with autism spectrum disorder (ASD), Attention-Deficit Hyperactive Disorder (ADHD), learning and language disorders, and other related exceptionalities. Teens learn new skills and make friends in a structured, low-ratio learning environment.",
         "url": "https://ebbuildingblocks.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1119,7 +1119,7 @@
         "description": "Supports each student according to their specific educational needs.",
         "url": "https://www.ecolecatholique.ca/education-specialisee",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1163,7 +1163,7 @@
         "description": "Helps people diagnosed on the autism spectrum live healthy, productive lives.",
         "url": "https://www.elsforautismcanada.com/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1302,7 +1302,7 @@
         "url": "https://freiheit.ca/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -1368,7 +1368,7 @@
         "url": "https://www.gpcso.org/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -1423,7 +1423,7 @@
         "url": "https://thegoodcompanions.ca/community-support-services/grocery-shopping-program/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "seniors",
             "transit"
         ]
@@ -1434,7 +1434,7 @@
         "description": "Supports post-secondary students through a wide range of issues that may be impacting their mental health and well-being, including depression, anxiety, substance use, academic stress, personal or family relationships, loneliness, identity, financial concerns, and other challenges.",
         "url": "https://good2talk.ca/ontario/",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1566,7 +1566,7 @@
         "description": "Supports famiiies financially with the costs of caring for a child with severe disabilities.",
         "url": "https://www.ontario.ca/page/assistance-children-severe-disabilities-program",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1577,7 +1577,7 @@
         "description": "Helps people with long-term physical disabilities pay for customized equipment, like wheelchairs and hearing aids.",
         "url": "https://www.ontario.ca/page/assistive-devices-program",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1599,7 +1599,7 @@
         "description": "Provides safe, high-quality care to avoid unnecessary visits to the emergency room.",
         "url": "https://health811.ontario.ca/static/guest/home",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1624,7 +1624,7 @@
             "local",
             "provincial"
         ],
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1657,7 +1657,7 @@
         "description": "Reduces drug costs for seniors turning 65 years of age or older, or turning 65 within 3 months.",
         "url": "https://forms.ontariodrugbenefit.ca/portal/EFormUpdate.aspx?usid=2fb77548-6c60-4619-9971-8542cd6df2a6&eFormId=600a8fe9-059f-4688-a358-3e9af217b5bc&DomainID=e98ae7fc-3a6c-42aa-8845-b6b165a4dd9c",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1679,7 +1679,7 @@
         "description": "Pay for many health services.",
         "url": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -1768,7 +1768,7 @@
         "url": "https://www.ontario.ca/page/get-help-high-prescription-drug-costs",
         "scope": "provincial",
         "category": [
-            "accessibility",
+            "health",
             "low-income"
         ]
     },
@@ -1812,7 +1812,7 @@
         "url": "https://harmerhouse.ca/outreach_program.html",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "food",
             "seniors"
         ]
@@ -1827,7 +1827,7 @@
             "national"
         ],
         "category": [
-            "accessibility",
+            "health",
             "food",
             "seniors"
         ]
@@ -1892,7 +1892,7 @@
         "url": "https://www.hospicecareottawa.ca/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "housing",
             "seniors"
         ]
@@ -1904,7 +1904,7 @@
         "url": "https://www.hpco.ca/",
         "scope": "provincial",
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -2007,7 +2007,7 @@
         "description": "Helps Autistic people participate fully in their community.",
         "url": "https://kerrysplace.org/",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2018,7 +2018,7 @@
         "description": "Promotes mental health, individual & relationship development, and healthy families.",
         "url": "https://kapwb.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2029,7 +2029,7 @@
         "description": "Offers free, multilingual, and confidential 24/7 support to help all young people Feel Out Loud.",
         "url": "https://kidshelpphone.ca/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2039,7 +2039,7 @@
         "name": "Kids on the Block Ottawa",
         "description": "Disability awareness, bullying prevention, and educational puppet performance.",
         "url": "https://www.kidsontheblockottawa.com",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2070,7 +2070,7 @@
         "description": "Offers a continuum of inclusive services, in French, from early childhood to adulthood, that promotes optimal development and support for wellness when facing the challenges of mental health, addictions, and concurrent disorders.",
         "url": "https://centrelecap.ca/en/lecap-home/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2081,7 +2081,7 @@
         "description": "Des programmes destinés aux élèves en difficulté de comportement dans un milieu scolaire.",
         "url": "https://letransit.cepeo.on.ca/services/programmes/programme-soutien-transit/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2116,7 +2116,7 @@
             "provincial"
         ],
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -2126,7 +2126,7 @@
         "description": "Aims to be Canada's leading service provider, resource, and advocate empowering people with disabilities to live and thrive in communities nationwide.",
         "url": "https://www.marchofdimes.ca/en-ca",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2189,7 +2189,7 @@
             "provincial"
         ],
         "category": [
-            "accessibility",
+            "health",
             "food",
             "low-income",
             "seniors"
@@ -2205,7 +2205,7 @@
             "provincial"
         ],
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -2219,7 +2219,7 @@
             "provincial"
         ],
         "category": [
-            "accessibility",
+            "health",
             "indigenous",
             "seniors",
             "transit"
@@ -2254,7 +2254,7 @@
         "url": "https://www.mpac.ca/en",
         "scope": "provincial",
         "category": [
-            "accessibility",
+            "health",
             "housing",
             "low-income",
             "seniors"
@@ -2267,7 +2267,7 @@
         "url": "https://mfso.ca/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "low-income",
             "mental_health",
             "newcomers"
@@ -2289,7 +2289,7 @@
         "description": "Brings together Autistic people, families, subject matter experts, and community partners to inform the federal government on how to carry out Canada's Autism Strategy.",
         "url": "https://nan-rna.ca/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2310,7 +2310,7 @@
         "name": "Neil Squire Society",
         "description": "Uses technology, knowledge, and passion to empower Canadians with disabilities.",
         "url": "https://www.neilsquire.ca",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2333,7 +2333,7 @@
         "url": "https://nrocrc.org/",
         "scope": "local",
         "category": [
-            "accessibility"
+            "health"
         ]
     },
 
@@ -2377,7 +2377,7 @@
         "url": "https://www.oldeforge.ca/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "food",
             "seniors",
             "transit"
@@ -2389,7 +2389,7 @@
         "description": "Offers support to families of children and youth on the autism spectrum.",
         "url": "https://www.ontario.ca/page/ontario-autism-program",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2400,7 +2400,7 @@
         "description": "Supports caregivers by being their one point of access to information, so they have what they need to be successful in their role.",
         "url": "https://ontariocaregiver.ca/",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2423,7 +2423,7 @@
         "url": "https://www.ontario.ca/page/ontario-disability-support-program",
         "scope": "provincial",
         "category": [
-            "accessibility",
+            "health",
             "low-income"
         ]
     },
@@ -2433,7 +2433,7 @@
         "description": "Helps everyone to be healthier at home through integrated and equitable care in partnership with the communities it serves.",
         "url": "https://ontariohealthathome.ca/",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2509,7 +2509,7 @@
         "description": "Promotes physical activity, fundamental movement skills, and peer connection for youth with autism through sport.",
         "url": "https://osegfoundation.ca/our-impact/autism-moves/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2520,7 +2520,7 @@
         "description": "Supports children with autism, learning disabilities, and intellectual disorders. The safe, structured, and nurturing environment allows children to receive the support they need to develop essential skills, gain independence, and thrive in their daily lives.",
         "url": "https://www.ottawaabaacademy.com/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2543,7 +2543,7 @@
         "url": "https://ottawaaa.org/",
         "scope": "local",
         "category": [
-            "accessibility"
+            "health"
         ]
     },
 
@@ -2553,7 +2553,7 @@
         "url": "https://ottawana.org/",
         "scope": "local",
         "category": [
-            "accessibility"
+            "health"
         ]
     },
 
@@ -2664,7 +2664,7 @@
         "description": "A nurse-led clinic that provides one-on-one support during an attempt to quit smoking. Provides a non-judgmental and supportive environment where they tailor a 'quit plan' to meet individual needs.",
         "url": "https://www.ottawaheart.ca/clinic/quit-smoking-program",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2679,7 +2679,7 @@
             "provincial"
         ],
         "category": [
-            "accessibility"
+            "health"
         ]
     },
 
@@ -2688,7 +2688,7 @@
         "description": "Promoting a new perspective on disability.",
         "url": "https://oilrc.com",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2825,7 +2825,7 @@
         "url": "https://owcs.ca/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "food",
             "seniors",
             "transit"
@@ -2863,7 +2863,7 @@
             "international"
         ],
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -2884,7 +2884,7 @@
         "url": "https://oa-ottawa.ca/",
         "scope": "local",
         "category": [
-            "accessibility"
+            "health"
         ]
     },
 
@@ -2904,7 +2904,7 @@
         "url": "https://www.octranspo.com/en/para-transpo/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "transit"
         ]
     },
@@ -2944,7 +2944,7 @@
         "description": "Provides adults with individualised literacy tutoring essential for learning, working, and living.",
         "url": "http://pwc-ottawa.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -2976,7 +2976,7 @@
         "name": "Pinecrest-Queensway Community Health Centre (PQCHC): Blind-Low Vision Early Intervention Program",
         "description": "Builds your knowledge about your child's learning style and builds your capacity to respond to their developmental needs.",
         "url": "https://www.firstwords.ca/vision",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3029,7 +3029,7 @@
         "description": "Provides personalised ABA therapy and family support led by licensed psychologists and behaviour analysts.",
         "url": "https://www.portialearning.com/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3105,7 +3105,7 @@
         "url": "https://qch.on.ca/GAOT",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -3136,7 +3136,7 @@
         "description": "Increases the labour force participation of people with an intellectual disability or on the autism spectrum.",
         "url": "https://readywillingable.ca/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3222,7 +3222,7 @@
         "description": "Promotes and strengthens literacy services to build engaged & empowered communities in Rideau, Ottawa, & the Valley.",
         "url": "https://rovln.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3244,7 +3244,7 @@
         "url": "https://www.rideauwood.org/",
         "scope": "local",
         "category": [
-            "accessibility"
+            "health"
         ]
     },
 
@@ -3263,7 +3263,7 @@
         "description": "Provides treatment and support that lets patients remove the labels and barriers that mental illness forces upon them.",
         "url": "https://www.theroyal.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3274,7 +3274,7 @@
         "description": "Offers services for people who need help with alcohol and/or opioid use.",
         "url": "https://theroyal.accessraam.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3296,7 +3296,7 @@
         "url": "https://on.legion.ca/",
         "scope": "provincial",
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -3358,7 +3358,7 @@
         "description": "Provides hope and support to individuals and families affected by addiction and related issues.",
         "url": "https://www.serenityrenewal.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3369,7 +3369,7 @@
         "description": "Helps people with a developmental disability or autism find available resources in the community to assist them in their daily lives.",
         "url": "https://scsonline.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3401,7 +3401,7 @@
         "description": "Offers personalized tools, evidence-based information, and support about quitting smoking, vaping, and tobacco use.",
         "url": "https://www.smokershelpline.ca/s/?language=en_US",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3423,7 +3423,7 @@
         "description": "Fournit plusieurs programmes pour soutenir les personnes autistes et leurs familles.",
         "url": "https://www.parlonsautisme.ca/",
         "scope": "local, provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3475,7 +3475,7 @@
         "description": "Provides moments of connection that create hope, support recovery, and save lives. Helps people connect to their strengths and find new ways to cope, live, and thrive.",
         "url": "https://988.ca/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3487,7 +3487,7 @@
         "url": "https://www.ontario.ca/page/connect-supports-survivors-violence?redirect_id=page%2Fget-help-if-you-are-experiencing-violence&redirect_year=2025",
         "scope": "provincial",
         "category": [
-            "accessibility",
+            "health",
             "survivor_support"
         ]
     },
@@ -3530,7 +3530,7 @@
         "description": "Offre un service d'écoute et de référence en français, 24/7, gratuit, anonyme, confidentiel, empathique et sans jugement par une équipe de bénévoles formés pour contribuer au bien-être mental des francophones adultes.",
         "url": "http://telaideoutaouais.ca/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3594,7 +3594,7 @@
         "description": "Provides financial assistance to excellent organisations across Canada to address the crisis of demand that exists, enable parents to tap into their child's potential, and provide meaningful opportunities for adults with Autism.",
         "url": "https://www.unityforautism.ca/",
         "scope": "national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3670,7 +3670,7 @@
         "description": "Provides handmade quilts to people living with cancer in Canada to bring physical and spiritual comfort.",
         "url": "https://victoriasquiltscanada.com/",
         "scope": "local, national",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3682,7 +3682,7 @@
         "url": "https://wabano.com/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "indigenous",
             "seniors",
             "transit"
@@ -3694,7 +3694,7 @@
         "description": "Offers multilingual support; accessible spaces; and safe, respectful care for all.",
         "url": "https://walkincounselling.com/",
         "scope": "provincial",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3737,7 +3737,7 @@
         "url": "https://wocrc.ca/program/adult-day-program/",
         "scope": "local",
         "category": [
-            "accessibility",
+            "health",
             "seniors"
         ]
     },
@@ -3779,7 +3779,7 @@
         "description": "Provides supportive listening, immediate crisis counselling on the phone or by chat, information on resources and service providers in the community, referrals to child and youth service providers in the community, a home-based intervention, and short-term follow-up service to children and youth ages 17 and under and for parents, guardians, caregivers, friends, or service providers who are concerned about a young person in crisis.",
         "url": "https://www.ysb.ca/services/ysb-mental-health/24-7-crisis-line/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3812,7 +3812,7 @@
         "description": "Supports families with youth (aged 12 to 17) who are at risk of out-of-home placement to foster care, a group home, or a correctional facility in response to a range of significant behavioural problems, including oppositional, aggressive, violent, or criminal behaviour; failing classes, not going to school, or experiencing other school problems; serious disrespect in the home and in the community; running away from home; using drugs and/or alcohol; or taking part in any other risky activities that could result in self-harm. Therapists engage key people in the youth's environment (family, school faculty, community members, etc.) and collaborate with family members to design the treatment plan.",
         "url": "https://www.ysb.ca/services/ysb-mental-health/intensive-family-support/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3823,7 +3823,7 @@
         "description": "Educates, supports, and empowers young people. Creates positive spaces that give a voice to marginalised genders. Advocates for the community and strives for equality for all of us.",
         "url": "https://www.ysb.ca/for-youth/youth-engagement/purple-sisters-youth-advisory/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3856,7 +3856,7 @@
         "description": "Works with existing supports and services to help families, children, and youth with complex needs find solutions and work towards a better life. Creates and implements an action plan that builds on the family's strengths, provides services to meet their needs, and guides them towards achieving their goals. Offered in partnership with Crossroads Children's Centre and Coordinated Access",
         "url": "https://www.ysb.ca/services/ysb-mental-health/wraparound-ottawa/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3867,7 +3867,7 @@
         "description": "Provides counselling services to young people (aged 12 up to 17 years old) and their families. Offers individual counselling to the youth on their own or to one or both parents on their own. Cooperates with youth and families to identify specific goals and work towards their achievement.",
         "url": "https://www.ysb.ca/services/ysb-mental-health/youth-family-counselling/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""
@@ -3878,7 +3878,7 @@
         "description": "Offers single counselling sessions for youth whose needs are more immediate.",
         "url": "https://www.ysb.ca/services/ysb-mental-health/youth-mental-health-walk-in-clinic/",
         "scope": "local",
-        "category": "accessibility",
+        "category": "health",
         "address": "",
         "lat": "",
         "long": ""

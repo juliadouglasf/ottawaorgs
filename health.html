@@ -34,7 +34,7 @@
     </script>
     </div>
     <div class="container-fluid">
-        <h1 class="mt-3 ms-2">Accessibility</h1>
+        <h1 class="mt-3 ms-2">Health</h1>
         <div class="grid-container">
           <div id="orgCards" class="row g-3"></div>
         </div>
@@ -45,7 +45,7 @@
               .then(response => response.json())
               .then(data => {
                 const container = document.getElementById('orgCards');
-                data.accessibility_orgs.forEach(org => {
+                data.health_orgs.forEach(org => {
                   const card = document.createElement('div');
                   card.className = 'grid-item card org-card';
                   card.innerHTML = `
