@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 
-<!-- head -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -54,9 +53,7 @@
   </script>
 </head>
 
-<!-- body -->
 <body>
-  <a class="skip-link" href="#main" tabindex="0">Skip to directory</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/">
@@ -65,80 +62,31 @@
       </a>
     </div>
   </header>
-  <main id="main" tabindex="1" class="home-page" >
-    <section class="hero" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <h1 id="page-title">onlyOttawa.</h1>
-        <p class="hero-lead">Find organizations in Ottawa.</p>
+  <main tabindex="1">
+    <section class="site-intro">
+        <h1 class="site-intro__title">onlyOttawa.</h1>
+        <p class="site-intro__blurb">Find organizations in Ottawa.</p>
+    </section>   
+    <input type="text" id="search-bar" placeholder="Search by name, category, or key word">
+    <div class="category-selection">
+      <h2 class="category-selection__header">General categories</h2>
+      <div class="category-selection__buttons">
+        <button href="">2SLGBTQIA+</button>
+        <button href="">Health</button>
+        <button href="">Environment</button>
+        <button href="">Food</button>
+        <button href="">Housing</butt>
+        <button href="">Indigenous</button>
+        <button href="">Newcomers</butt>
+        <button href="">Seniors</button>
+        <button href="">Violence support</button>
       </div>
-    </section>
-    <section class="directory-shell" data-browse-view="2SLGBTQIA+" aria-labelledby="directory-heading">
-      <div class="section-heading">
-        <h2 id="directory-heading">What are you looking for?</h2>
-        <p class="dataset-status" id="data-status">Information updated Oct 22, 2026</p>
-      </div>      
-      <input type="text" id="search-bar" placeholder="Search by name">
-      <nav class="category-buttons" aria-label="Choose the organization category">
-        <a href="#" class="category-button" data-view="2SLGBTQIA+">2SLGBTQIA+</a>
-        <a href="#" class="category-button" data-view="health">Health</a>
-        <a href="#" class="category-button" data-view="environment">Environment</a>
-        <a href="#" class="category-button" data-view="food">Food</a>
-        <a href="#" class="category-button" data-view="housing">Housing</a>
-        <a href="#" class="category-button" data-view="indigenous">Indigenous</a>
-        <a href="#" class="category-button" data-view="newcomers">Newcomers</a>
-        <a href="#" class="category-button" data-view="seniors">Seniors</a>
-        <a href="#" class="category-button" data-view="violence_support">Violence Support</a>
-      </nav>
-      <div id="filters" hidden>
-        <fieldset class="category-control">
-          <legend class="sr-only">Type of organization</legend>
-          <div class="segmented-control">
-            <button type="button" onClick={selectCategory} data-category="2SLGBTQIA+" aria-pressed="true">2SLGBTQIA+</button>
-            <button type="button" onClick={selectCategory} data-category="health" aria-pressed="false">Health</button>
-            <button type="button" onClick={selectCategory} data-category="environment" aria-pressed="false">Environment</button>
-            <button type="button" onClick={selectCategory} data-category="food" aria-pressed="false">Food</button>
-            <button type="button" onClick={selectCategory} data-category="housing" aria-pressed="false">Housing</button>
-            <button type="button" onClick={selectCategory} data-category="indigenous" aria-pressed="false">Indigenous</button>
-            <button type="button" onClick={selectCategory} data-category="newcomers" aria-pressed="false">Newcomers</button>
-            <button type="button" onClick={selectCategory} data-category="seniors" aria-pressed="false">Seniors</button>
-            <button type="button" onClick={selectCategory} data-category="violence_support" aria-pressed="false">Violence Support</button>
-          </div>
-        </fieldset>
-      </div>
-      <div id="map"></div>
-      <div class="org-list" id="org-list">
-        <!-- <article class="org-card" data-resource-id="Amethyst Centre Ottawa" data-browse-views="2SLGBTQIA+" lang="en">
-          <div class="card-header">
-            <div>
-              <div class="tags">
-                <span class="tag browse-view-tag" data-view="2SLGBTQIA+">2SLGBTQIA+</span>
-                <span class="tag">addiction</span>
-                <span class="tag">mental health</span>
-              </div>
-              <h3>
-                <a href="https://amethyst-ottawa.org/">Amethyst Centre Ottawa</a>
-              </h3>
-            </div>
-          </div>
-          <p class="description">
-            "Supports women and gender-diverse individuals by offering a range of alternative addiction services. Supports the community to take control of factors that impact health and well-being in healing and recovery."
-          </p>
-          <d1 class="card-facts">
-            <div class="fact">
-              <dt>Location</dt>
-              <dd data-location>488 Wilbrod Street</dd>
-            </div>
-          </d1>
-          <p class="verified">
-            Updated <time datetime="2026-10-27">Oct 27, 2026</time>
-          </p>
-        </article> -->
-      </div>
-    </section>
+    </div>
+    <!-- <div id="map"></div> -->
+    <!-- <div id="org-list"></div> -->
   </main>
 
-  <div id="footer"></div>
-  <footer class="site-footer">
+  <footer>
     <div class="footer-inner">
       <strong>onlyOttawa.</strong>
       <p class="operator-statement">
