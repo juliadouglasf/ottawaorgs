@@ -304,6 +304,17 @@
     },
 
     {
+        "name": "Better Jobs Ontario",
+        "description": "Provides eligible applicants with skills training for in-demand jobs and financial job.",
+        "url": "https://www.ontario.ca/page/better-jobs-ontario",
+        "scope": "provincial",
+        "category": "job-seeking",
+        "address": "", 
+        "lat": "",
+        "long": ""
+    },
+
+    {
         "name": "Big Brothers and Big Sisters of Ottawa (BBBSO) Prism",
         "description": "Community and school-based program that connects children and youth who identify as 2SLGBTQIA+ with an adult mentor who also identifies as 2SLGBTQIA+ for a one-on-one mentoring relationship.",
         "url": "https://www.bbbso.ca/get-involved/prism/",
@@ -753,20 +764,42 @@
         "url": "https://www.cheo.on.ca/en/clinics-services-programs/autism-services.aspx",
         "scope": "local",
         "category": "health",
-        "address": "",
-        "lat": "",
-        "long": ""
+        "address": "401 Smyth Road",
+        "lat": "45.4014803",
+        "long": "-75.6514615"
     },
 
     {
-        "name": "CHEO Gender Diversity Clinic",
+        "name": "CHEO: Gender Diversity Clinic",
         "description": "Works with families to create individualized care plans that support each youth's gender affirmation goals.",
         "url": "https://www.cheo.on.ca/en/clinics-services-programs/gender-diversity-clinic.aspx",
         "scope": "local",
         "category": "2SLGBTQIA+",
-        "address": "",
-        "lat": "",
-        "long": ""
+        "address": "401 Smyth Road",
+        "lat": "45.4014803",
+        "long": "-75.6514615"
+    },
+
+    {
+        "name": "CHEO: Psychiatric Emergency Assessment",
+        "description": "Supports community hospitals in the management of pediatric mental health acute, high-risk patients.",
+        "url": "https://www.cheo.on.ca/en/clinics-programs/a-z-directory/mental-health/psychiatric-emergency-assessment/",
+        "scope": "local",
+        "category": "health",
+        "address": "401 Smyth Road",
+        "lat": "45.4014803",
+        "long": "-75.6514615"
+    },
+
+    {
+        "name": "CHEO: YouthNet",
+        "description": "Offers bilingual, for-youth by-youth, alternative mental-health support services for youth aged 13 to 20. Works to reduce the stigma surrounding mental health and illness through prevention and intervention programs, education, research, and advocacy.",
+        "url": "https://www.cheo.on.ca/en/get-involved/youthnet/",
+        "scope": "local",
+        "category": "health",
+        "address": "2305 Saint-Laurent Boulevard, Unit 300B",
+        "lat": "45.384013",
+        "long": "-75.618685"
     },
 
     {
@@ -2415,6 +2448,17 @@
     },
 
     {
+        "name": "OneStopTalk",
+        "description": "A free, confidental service that lets kids and youth get immediate mental health support with a registered therapist/clinician in English, French, or your preferred language.",
+        "url": "https://onestoptalk.ca/",
+        "scope": "provincial",
+        "category": "health",
+        "address": "virtual",
+        "lat": "",
+        "long": ""
+    },
+
+    {
         "name": "The Ontario Caregiver Organization",
         "description": "Supports caregivers by being their one point of access to information, so they have what they need to be successful in their role.",
         "url": "https://ontariocaregiver.ca/",
@@ -2464,6 +2508,17 @@
         "url": "https://www.ontariohealthcoalition.ca/",
         "scope": "provincial",
         "category": "health",
+        "address": "",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Ontario Job Creation Partnerships",
+        "description": "Provides funding for employers to give work experience to unemployed Ontarians.",
+        "url": "https://www.ontario.ca/page/ontario-job-creation-partnerships",
+        "scope": "provincial",
+        "category": "job-seeking",
         "address": "",
         "lat": "",
         "long": ""
@@ -2787,7 +2842,18 @@
     },
 
     {
-        "name": "Ottawa Public Library",
+        "name": "Ottawa Public Health (OPH): Suicide Prevention Ottawa (SPO)",
+        "description": "A group of organizations working together in Ottawa to make services more effective at preventing suicide among children, youth, and young adults.",
+        "url": "https://www.ottawapublichealth.ca/clinics-education-and-supports/mental-health/suicide-prevention/suicide-prevention-ottawa-spo/",
+        "scope": "local",
+        "category": "health",
+        "address": "",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Ottawa Public Library (OPL)",
         "description": "Provides blogs, events, and online resources for newcomers.",
         "url": "https://collections.biblioottawalibrary.ca/en/newcomers-1",
         "category": "newcomers",
@@ -2937,6 +3003,141 @@
             "health",
             "transit"
         ]
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): Caregiver Support Group",
+        "description": "Free peer support group for parents and caregivers of youth and young adults (ages 16-25) navigating mental health challenges. Peer-facilitated by a Pleo Family Peer Supporter and a Social Worker from The Royal.",
+        "url": "https://pleo.on.ca/how-we-help/in-person-support-groups/",
+        "scope": "local",
+        "category": "health",
+        "address": "The Royal Ottawa Mental Health Centre; 1145 Carling Avenue",
+        "lat": "45.3889115",
+        "long": "-75.7306421"
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): French SMART Recovery Family and Friends Drop-In Virtual Support Group",
+        "description": "Offers a safe, supportive space where family members and friends (aged 18 or older) supporting a loved one struggling with addictions or addictive behaviours can connect, share information and resources, and find support with a community that understands. Offered in French.",
+        "url": "https://pleo.on.ca/how-we-help/parent-support-groups-virtual/",
+        "scope": "provincial",
+        "category": "health",
+        "address": "virtual",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): Drop-In Virtual Parent Support Group for Parents and Caregivers of Youth",
+        "description": "For parents and caregivers of youth and young adults (ages 13-25) facing mental health or addiction challenges.",
+        "url": "https://pleo.on.ca/how-we-help/parent-support-groups-virtual/",
+        "scope": "provincial",
+        "category": "health",
+        "address": "virtual",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): Journaling as a Wellness Tool Virtual Group",
+        "description": "Free, interactive 9-week virtual group for parents and caregivers supporting children, youth, and young adults (ages 0-25) facing mental health or addiction challenges. Offers a welcoming, guided space to pause, reflect, and explore journaling as a way to support your well-being.",
+        "url": "https://pleo.on.ca/how-we-help/parent-support-groups-virtual/",
+        "scope": "provincial",
+        "category": "health",
+        "address": "virtual",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): Kanata Parent Support Group",
+        "description": "Free drop-in peer support group for parents and caregivers of children and youth (ages 6-19) facing mental health or addiction challenges.",
+        "url": "https://pleo.on.ca/how-we-help/in-person-support-groups/",
+        "scope": "local",
+        "category": "health",
+        "address": "Western Ottawa Community Resource Centre (WOCRC); 2 MacNeil Court",
+        "lat": "45.29913330078125",
+        "long": "-75.89057922363281"
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): Manotick and Area Parent Support Group",
+        "description": "Free drop-in peer support group for parents and caregivers of children, youth, and young adults (ages 0-25) facing mental health or addiction challenges.",
+        "url": "https://pleo.on.ca/how-we-help/in-person-support-groups/",
+        "scope": "local",
+        "category": "health",
+        "address": "LUME Club; 1138 Tighe Street",
+        "lat": "45.225746154785156",
+        "long": "-75.68313598632812"
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): On-Site Support",
+        "description": "Meet a Pleo Family Peer Supporter on-site in your community for one-on-one support, at one of Pleo's partner mental health agencies, community service organizations, or hospitals or virtually.",
+        "url": "https://pleo.on.ca/how-we-help/on-site-support-schedule/",
+        "scope": [
+            "local",
+            "provincial"
+        ],
+        "category": "health",
+        "address": "Youth Services Bureau of Ottawa (YSB); 1355 Bank Street, Suite 300",
+        "lat": "45.3880035",
+        "long": "-75.6750757"
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): One-on-One Support",
+        "description": "Connects parents and caregivers with Family Peer Supporters in your community for one-on-one meetings, typically over 8 weeks.",
+        "url": "https://pleo.on.ca/",
+        "scope": "local",
+        "category": "health",
+        "address": "",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): Parent/Caregiver Neurodevelopmental Drop-In Virtual Support Group",
+        "description": "Group for parents and caregivers of children or youth (ages 0-18) navigating neurodevelopmental challenges or neurodivergence.",
+        "url": "https://pleo.on.ca/how-we-help/parent-support-groups-virtual/",
+        "scope": "provincial",
+        "category": "health",
+        "address": "virtual",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): Parents Helpline",
+        "description": "Parents or caregivers of children up to age 25 can call anytime, as often as needed - no waitlist, no fee, no paperwork, just immediate support.",
+        "url": "https://pleo.on.ca/",
+        "scope": "provincial",
+        "category": "health",
+        "address": "",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): Parents of Suicidal Youth Virtual Support Group",
+        "description": "Connect with other parents and caregivers of suicidal youth and young adults up to age 25.",
+        "url": "https://pleo.on.ca/how-we-help/parent-support-groups-virtual/",
+        "scope": "provincial",
+        "category": "health",
+        "address": "virtual",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Parents' Lifeline of Eastern Ontario (PLEO): SMART Recovery Family and Friends Drop-In Virtual Support Group",
+        "description": "Offers a safe, supportive space where family members and friends (aged 18 or older) supporting a loved one struggling with addictions or addictive behaviours can connect, share information and resources, and find support with a community that understands.",
+        "url": "https://pleo.on.ca/how-we-help/parent-support-groups-virtual/",
+        "scope": "provincial",
+        "category": "health",
+        "address": "virtual",
+        "lat": "",
+        "long": ""
     },
 
     {
@@ -3501,6 +3702,16 @@
     },
 
     {
+        "name": "Step Up Step Down",
+        "description": "Bilingual live-in-treatment program for youth aged 12 to 17 with complex mental health needs that addresses a service gap between hospitalization and community care. Administered by the Youth Services Bureau (YSB), CHEO, and Le CAP.",
+        "url": "https://www.ysb.ca/services/ysb-mental-health/step-up-step-down/",
+        "category": "health",
+        "address": "1199 Carling Avenue, Unit B",
+        "lat": "45.38731002807617",
+        "long": "-75.7314453125"
+    },
+
+    {
         "name": "Suicide Crisis Helpline",
         "description": "Provides moments of connection that create hope, support recovery, and save lives. Helps people connect to their strengths and find new ways to cope, live, and thrive.",
         "url": "https://988.ca/",
@@ -3805,6 +4016,45 @@
     },
 
     {
+        "name": "Youth of Manotick Association (YOMA): Dungeons & Dragons (D&D)",
+        "description": "D&D campaigns for youth ages 12+.",
+        "url": "https://www.yoma.ca/d-d",
+        "category": "youth",
+        "address": "Manotick Community Centre; 5572 Doctor Leach Drive",
+        "lat": "45.2220555",
+        "long": "-75.6865968"
+    },
+
+    {
+        "name": "Youth of Manotick Association (YOMA): Math Help Night",
+        "description": "Free drop-in homework help for grades 1-9.",
+        "url": "https://www.yoma.ca/",
+        "category": "kids",
+        "address": "LUME Club; 1138 Tighe Street",
+        "lat": "45.2254085",
+        "long": "-75.6834849"
+    },
+
+    {
+        "name": "Youth of Manotick Association (YOMA): Pre-Teen Nights",
+        "description": "Weekly activities for youth in grades 4-6.",
+        "url": "https://www.yoma.ca/pre-teen-nights",
+        "category": "kids",
+        "address": "Manotick Community Centre; 5572 Doctor Leach Drive",
+        "lat": "45.2220555",
+        "long": "-75.6865968"
+    },
+
+    {
+        "name": "Youth of Manotick Association (YOMA): Youth Advisors",
+        "description": "Local youth (ages 12-17) get together with YOMA staff to share ideas for programs, activities, and outings and to talk about ways to promote YOMA to other youth.",
+        "category": "youth",
+        "address": "1139C Mill Street",
+        "lat": "45.226016",
+        "long": "-75.6844604"
+    },
+
+    {
         "name": "Youth Services Bureau (YSB): 24/7 Crisis Line and Crisis Chat",
         "description": "Provides supportive listening, immediate crisis counselling on the phone or by chat, information on resources and service providers in the community, referrals to child and youth service providers in the community, a home-based intervention, and short-term follow-up service to children and youth ages 17 and under and for parents, guardians, caregivers, friends, or service providers who are concerned about a young person in crisis.",
         "url": "https://www.ysb.ca/services/ysb-mental-health/24-7-crisis-line/",
@@ -3813,6 +4063,63 @@
         "address": "",
         "lat": "",
         "long": ""
+    },
+
+    {
+        "name": "Youth Services Bureau (YSB): Downtown Services and Drop-In",
+        "description": "Provides a safe place for youth aged 16 to 20 who are unstably housed, live in poverty, or are living on the streets. Youth work with counsellors to identify their needs, set goals, and get connected to the support and services they need to achieve those goals.",
+        "url": "https://www.ysb.ca/services/community-and-housing-services/drop-in/",
+        "scope": "local",
+        "category": "housing",
+        "address": "Youth Services Bureau (YSB) Drop-In Services; 147 Besserer Street",
+        "lat": "45.4268948",
+        "long": "-75.688669"
+    },
+
+    {
+        "name": "Youth Services Bureau (YSB) Employment Services",
+        "description": "Offers job seekers of all ages support to prepare for the job market and find employment.",
+        "url": "https://www.ysb.ca/services/ysb-employment-services/",
+        "scope": "local",
+        "category": "job-seeking",
+        "address": [
+            "Youth Services Bureau of Ottawa (YSB); 1355 Bank Street, Unit 703",
+            "301 Moodie Drive, Unit 203",
+            "Beacon Hill Shopping Centre; 2339 Ogilvie Road, Unit 24"
+        ],
+        "lat": [
+            "45.3880035",
+            "45.3265965",
+            "45.4518802"
+        ],
+        "long": [
+            "-75.6750757",
+            "-75.8347104",
+            "-75.5982149"
+        ] 
+    },
+
+    {
+        "name": "Youth Services Bureau (YSB) Employment Services: Future Ready",
+        "description": "11-week paid program including career exploration and work experience for youth aged 18 to 20 that reside in the Ottawa area, are not in school, and are not currently working.",
+        "url": "https://ysbes.ca/future-ready/",
+        "scope": "local",
+        "category": "job-seeking",        
+        "address": [
+            "Youth Services Bureau of Ottawa (YSB); 1355 Bank Street, Unit 703",
+            "301 Moodie Drive, Unit 203",
+            "Beacon Hill Shopping Centre; 2339 Ogilvie Road, Unit 24"
+        ],
+        "lat": [
+            "45.3880035",
+            "45.3265965",
+            "45.4518802"
+        ],
+        "long": [
+            "-75.6750757",
+            "-75.8347104",
+            "-75.5982149"
+        ] 
     },
 
     {
@@ -3827,7 +4134,7 @@
     },
 
     {
-        "name": "Youth Services Bureau of Ottawa (YSB) Housing and Shelter",
+        "name": "Youth Services Bureau of Ottawa (YSB): Housing and Shelter",
         "description": "Offers multiple services and housing programs to suit youth in a variety of life situations.",
         "url": "https://www.ysb.ca/services/community-and-housing-services/housing-and-shelter/",
         "scope": "local",
@@ -3838,11 +4145,33 @@
     },
 
     {
+        "name": "Youth Services Bureau (YSB): Housing Services",
+        "description": "Helps youth aged 16 to 20 find and maintain safe and appropriate housing, whether it be immediate access to emergency shelters or longer-term solutions.",
+        "url": "https://www.ysb.ca/services/community-and-housing-services/housing-services-trusteeship/",
+        "scope": "local",
+        "category": "housing",
+        "address": "Youth Services Bureau (YSB) Drop-In Services; 147 Besserer Street",
+        "lat": "45.4268948",
+        "long": "-75.688669"
+    },
+
+    {
         "name": "Youth Services Bureau (YSB): Intensive Family Support",
         "description": "Supports families with youth (aged 12 to 17) who are at risk of out-of-home placement to foster care, a group home, or a correctional facility in response to a range of significant behavioural problems, including oppositional, aggressive, violent, or criminal behaviour; failing classes, not going to school, or experiencing other school problems; serious disrespect in the home and in the community; running away from home; using drugs and/or alcohol; or taking part in any other risky activities that could result in self-harm. Therapists engage key people in the youth's environment (family, school faculty, community members, etc.) and collaborate with family members to design the treatment plan.",
         "url": "https://www.ysb.ca/services/ysb-mental-health/intensive-family-support/",
         "scope": "local",
         "category": "health",
+        "address": "",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Youth Services Bureau (YSB): One-on-One Anger Management Program",
+        "description": "Works with youth to understand and address the links between anger and action, which can sometimes lead to conflict with the law.",
+        "url": "https://www.ysb.ca/services/youth-justice-services/one-on-one-anger-management-program/",
+        "scope": "local",
+        "category": "",
         "address": "",
         "lat": "",
         "long": ""
@@ -3871,12 +4200,32 @@
     },
 
     {
+        "name": "Youth Services Bureau (YSB): School Program",
+        "description": "School program for youth ages 16 to 21 where students work at their own pace.",
+        "url": "https://www.ysb.ca/services/community-and-housing-services/school-program/",
+        "scope": "local",
+        "category": "youth",
+        "address": "Youth Services Bureau (YSB) Drop-In Services; 147 Besserer Street",
+        "lat": "45.4268948",
+        "long": "-75.688669"
+    },
+
+    {
         "name": "Youth Services Bureau (YSB): Spectrum 2SLGBTQ Community Youth Group",
         "description": "Provides workshops, discussion groups, art collaborations, counselling services, peer mentoring, and primary care resources.",
         "url": "https://www.ysb.ca/for-youth/youth-engagement/spectrum-lgbtq-community-youth-group/",
         "scope": "local",
         "category": "2SLGBTQIA+",
         "address": "",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Youth Services Bureau (YSB): William E. Hay Centre",
+        "description": "A 40-bed residential facility serving male youth in secure detention (pre-trial) and secure custody (post-trial). Provides a series of educational options and life skills training that give youth the knowledge and practical skills they need in everyday life. The McHugh School Program (Section 23) teaches a variety of high school courses for credit as well as skills-building courses, such as dry-walling, woodworking, and small engine repair. In addition, the Hay Centre offers the following life skills programs: Social Skills and Arts Program, Faith Program, Anger Management, Cognitive Self-Change, and Cognitive-based Life Skills Program.",
+        "scope": "local",
+        "category": "youth",
         "lat": "",
         "long": ""
     },
@@ -3904,12 +4253,34 @@
     },
 
     {
+        "name": "Youth Services Bureau (YSB): Youth Health Clinic",
+        "description": "Provides young people, ages 16-24, with a convenient and youth-friendly place to get medical treatment: an alternative to emergency room visits. Preventative dental services, such as teeth cleanings, are also offered free of charge.",
+        "url": "https://www.ysb.ca/services/community-and-housing-services/youth-health-clinic/",
+        "scope": "local",
+        "category": "health",
+        "address": "Youth Services Bureau (YSB) Drop-In Services; 147 Besserer Street",
+        "lat": "45.4268948",
+        "long": "-75.688669"
+    },
+
+    {
         "name": "Youth Services Bureau (YSB): Youth Mental Health Walk-In Clinic",
         "description": "Offers single counselling sessions for youth whose needs are more immediate.",
         "url": "https://www.ysb.ca/services/ysb-mental-health/youth-mental-health-walk-in-clinic/",
         "scope": "local",
         "category": "health",
         "address": "",
+        "lat": "",
+        "long": ""
+    },
+
+    {
+        "name": "Youth Services Bureau (YSB): Youth Shelter Diversion Program",
+        "description": "Provides immediate, youth-centred support to people aged 16 to 24 experiencing housing instability. Designed to help young people avoid entering the shelter system by first exploring safe, alternative solutions tailored to their unique situations.",
+        "url": "https://www.ysb.ca/services/community-and-housing-services/youth-shelter-diversion/",
+        "scope": "local",
+        "category": "housing",
+        "address": "virtual",
         "lat": "",
         "long": ""
     },
