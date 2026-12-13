@@ -36,6 +36,8 @@
     fetch('navbar.html').then(response => response.text()).then(data => document.getElementById('navbar').innerHTML = data);
   </script>
 
+  <div id="map"></div>
+
   <div class="container-fluid ps-4 mt-4">
     <h1>Search results</h1>
     <ul id="results-list" class="list-group"></ul>
@@ -69,6 +71,7 @@
     <script>
       fetch('footer.html').then(response => response.text()).then(data => document.getElementById('footer').innerHTML = data);
     </script>
+    <script type="module" src="map.js"></script>
   </div>
 
 
