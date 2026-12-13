@@ -1,11 +1,3 @@
-@font-face {
-  font-family: 'Sentient-Extralight', serif;
-  font-weight: 100 100;
-  font-style: normal;
-  src: url("/assets/Sentient/Fonts/WEB/fonts/Sentient-Extralight.woff2") format('woff2');
-  font-display: swap;
-}
-
 :root {
   color: #253c43;
   font-synthesis: none;
@@ -134,6 +126,11 @@ h1,h2,h3 {
 :focus-visible {
   outline-offset: 4px;
   outline: 3px solid #aa4c1e
+}
+
+.header-inner {
+  font-family: 'Sentient-Extralight', serif;
+  src: url("./assets/Sentient/Fonts/WEB/fonts/Sentient-Extralight.woff2") format('woff2');
 }
 
 .site-header {
