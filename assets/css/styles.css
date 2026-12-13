@@ -1,3 +1,5 @@
+@import url('./sentient.css');
+
 :root {
   color: #253c43;
   font-synthesis: none;
@@ -130,7 +132,6 @@ h1,h2,h3 {
 
 .header-inner {
   font-family: 'Sentient-Extralight', serif;
-  src: url("./assets/Sentient/Fonts/WEB/fonts/Sentient-Extralight.woff2") format('woff2');
 }
 
 .site-header {
