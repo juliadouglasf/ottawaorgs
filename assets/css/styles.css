@@ -144,6 +144,10 @@ h1,h2,h3 {
   outline: 3px solid #aa4c1e
 }
 
+header {
+  background: var(--navy);
+}
+
 .header-inner {
   font-family: 'Sentient-Extralight', serif;
 }
@@ -168,12 +172,12 @@ main {
   align-items: center;
   gap: 1rem;
   min-height: 82px;
-  display: flex
+  display: flex;
 }
 
 .brand {
   min-width: 0;
-  color: var(--navy);
+  color: var(--pale);
   letter-spacing: -.025rem;
   align-items: center;
   gap: .7rem;
