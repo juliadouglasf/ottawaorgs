@@ -20,6 +20,10 @@
   font-family: Atkinson Hyperlegible Next,system-ui,-apple-system,Segoe UI,sans-serif
 }
 
+html {
+  min-height: 100%;
+}
+
 #search-bar {
   min-width: 285px;
 }
@@ -65,6 +69,10 @@ button {
   white-space: pre-line
 }
 
+footer {
+  margin-top: auto;
+}
+
 .footer-inner {
   width: min(1120px,100% - 3rem);
   margin: auto
@@ -87,8 +95,12 @@ button {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
   min-width: 280px;
-  margin: 0;
+  min-height: 100vh;
+  margin: 0px;
+  border: 0;
 }
 
 button,input {
@@ -142,6 +154,10 @@ h1,h2,h3 {
 .header-inner,main {
   width: min(1120px,100% - 3rem);
   margin: auto
+}
+
+main {
+  flex: 1;
 }
 
 .header-inner {
