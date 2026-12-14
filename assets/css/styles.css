@@ -130,7 +130,9 @@ p {
 }
 
 h1,h2,h3 {
-  color: var(--navy)
+  color: var(--navy);
+  font-family: 'Sentient-Light';
+  font-size: xx-large;
 }
 
 [hidden] {
